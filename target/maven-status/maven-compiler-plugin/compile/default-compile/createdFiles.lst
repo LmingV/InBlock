@@ -1,0 +1,9 @@
+me\in7\inblock\InBlock.class
+me\in7\inblock\util\TextUtil.class
+me\in7\inblock\listener\WarehouseListener.class
+me\in7\inblock\config\BlockDefinition.class
+me\in7\inblock\gui\WarehouseHolder.class
+me\in7\inblock\listener\BlockListener.class
+me\in7\inblock\command\InbCommand.class
+me\in7\inblock\config\ConfigManager.class
+me\in7\inblock\store\PlacedBlockStore.class
